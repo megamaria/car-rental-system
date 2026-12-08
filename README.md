@@ -10,7 +10,7 @@ Admins manage car data and verify bookings and payments.
 
 | No | Full Name                        | Student ID | Role | GitHub Account |
 |----|----------------------------------|------------|------|----------------|
-| 1  | Mega Maria Wilda Welan           |001202500040|Member|                |
+| 1  | Mega Maria Wilda Welan           |001202500040|Member| @megamaria     |
 | 2  | Raisa Kalauw                     |001202500128|Member| @rskalaa       |
 | 3  | Aurelia Jasifa Putri Simanjuntak |001202500201|Member|                |
 | 4  | Januardo Baptista Bulu Dangga    |001202500107|Member|                |
